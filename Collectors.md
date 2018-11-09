@@ -1,23 +1,39 @@
 # List of all collectors
-
-* AsiaCollector
-* BicingCollector
-* CityOsCollector
-* **DecidimCollector:** Proposals and meetings from [PAM process at Decidim Barcelona](https://www.decidim.barcelona/processes/pam/) through the [GraphQL API](https://www.decidim.barcelona/api/docs)
-* DecodeCollector
-* EquipmentCollector
-* InsideAirbnbCollector
-* IrisCollector
-* OHBCollector
-* OHBCollector2
-* OHBCollector3
-* PointsInterestCollector
-* SentiloCollector
-* SmartCitizenCollector
-* TouristicHouse
-* SentiloCollector
-
 These are available at https://github.com/DECODEproject/bcnnow/tree/master/apps/backend/data
+
+## AsiaCollector
+It is the system in charge of city equipment. This system fulfills two functions. One is to keep an up to date record of all city buildings and their usage, while the second is to keep a day to day agenda of all public activities held on public buildings. _FILE. XML._
+
+## BicingCollector
+
+## CityOsCollector
+Internal data lake of the city council, currently under final stages of development, scheduled to start working by January 2018. Currently, initial use cases are being considered for the platform, but eventually the data from ODI, Sentilo, IRIS, ASIA and many other city council sources will be connected to the infrastructure. _ACCESS NOT AVAILABLE. FORMAT NOT AVAILABLE._
+
+## DecidimCollector
+Proposals and meetings from [PAM process at Decidim Barcelona](https://www.decidim.barcelona/processes/pam/) through the [GraphQL API](https://www.decidim.barcelona/api/docs). _API. JSON._
+
+## DecodeCollector
+
+## EquipmentCollector
+
+## InsideAirbnbCollector
+It is an independent, non-commercial set of tools and data that allows users to explore how Airbnb is being used in cities. It is a mission-driven activist project which provides data and tools for an informed debate on the impact of Airbnb on residential communities, also for Barcelona. _FILE. CSV._
+
+## IrisCollector
+It is the “citizen relation system” of the city. An infrastructure that handles all the citizen interactions with the city via phone, person, email or other online means. It stores citizens demands and requirements, which are classified according to a predefined ontology and sent to its allocated supervisors. The city council has then roughly 30 days to attend to those petitions, some of which are tagged with geolocated information. _FILE. JSON _
+
+## OHBCollector(2,3)
+
+## PointsInterestCollector
+
+## SentiloCollector: 
+IoT sensor platform of the city. Currently a closed platform, accessible only to partners, which also has a public area. The platform allows to connect and consume sensors in a federated way. It contains mainly sensors from city council services and pilot projects that have been connected as proof. _API. JSON._
+
+## SmartCitizenCollector
+It is a platform to generate participatory processes of people in the cities. Connecting data, people and knowledge, the objective of the platform is to build productive open indicators and distributed tools._ API. JSON. _
+
+## TouristicHouse
+
 
 # Getting started with adding new collector
 
