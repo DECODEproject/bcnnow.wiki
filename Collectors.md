@@ -1,1 +1,45 @@
-List of all collectors
+# List of all collectors
+
+* AsiaCollector
+* BicingCollector
+* CityOsCollector
+* **DecidimCollector:** Proposals and meetings from [PAM process at Decidim Barcelona](https://www.decidim.barcelona/processes/pam/) through the [GraphQL API](https://www.decidim.barcelona/api/docs)
+* DecodeCollector
+* EquipmentCollector
+* InsideAirbnbCollector
+* IrisCollector
+* OHBCollector
+* OHBCollector2
+* OHBCollector3
+* PointsInterestCollector
+* SentiloCollector
+* SmartCitizenCollector
+* TouristicHouse
+* SentiloCollector
+
+These are available at https://github.com/DECODEproject/bcnnow/tree/master/apps/backend/data
+
+# Getting started with adding new collector
+
+_This guide is based on the experience of [DecidimCollector](https://github.com/DECODEproject/bcnnow/tree/dddc/apps/backend/data/collectors/pull/DecidimCollector)._ 
+
+The collectors folder is organized in a way that the collectors which use pull technology and the collectors which use push technology are subdivided in two different folders. 
+
+Each collector has its folder with three files: a configuration file, a payload definition file, and an execution file. The first one includes a Python class that defines a JSON record with all the configuration parameters needed by the collector. The second one contains a Python class with all the record attributes which are specific of that kind of data source, getter and setter methods, and a method which returns a JSON record containing all the attributes. The third one contains a Python class with four methods: _start()_ is the main method whose purpose is to loop for all the files to be accessed or all the API calls to be executed. For each file or API access, it calls the _sendRequest()_ which takes a URL as parameter and returns the data retrieved from that URL. According to the access method, _sendRequest()_ is able to get data with different formats (e.g. API, XML, CSV, JSON) by using the proper Python package. Once the data is retrieved, _start()_ calls _saveData(_). This method has the purpose of accessing each record represented in the original format, calling _buildRecord()_ to create an instance of the record coded in the internal unified format for that data source and using _store()_ from StorageHelper to save the record into MongoDB. Sending records to Kafka is also possible just by updating the corresponding JSON attribute of the main configuration file of the project (i.e., bcnnow-master/config/Config.py). 
+
+The execution file of each collector should be inserted into the cron job whenever a collector requires to be periodically executed to get data from the original source (this is not the case for _DecidimCollector_).
+
+In particular, the following files were added to the _DecidimCollector_ folder:
+- Config.py
+- DecidimProposalCollector.py
+- DecidimProposalPayload.py
+- DecidimMeetingCollector.py
+- DecidimMeetingPayload.py
+
+Then, to allow citizens to explore the data, the dataset must be added to the [list of datasets](https://github.com/DECODEproject/bcnnow/blob/dddc/apps/frontend/js/dashboard/datasets.js). 
+
+If it were of interest, the panel to be shown when a map marker is clicked can be customized at the _getMakerPanel()_ method [of the main JS](https://github.com/DECODEproject/bcnnow/blob/master/apps/frontend/js/dashboard/main.js).
+
+To create a permanent dashboard in BarcelonaNow, the corresponding page should be added at the [main HTML](https://github.com/DECODEproject/bcnnow/blob/master/apps/frontend/main.html) and the [dashboard JS](https://github.com/DECODEproject/bcnnow/blob/master/apps/frontend/js/dashboard/dashboard.js).
+
+The code of the full process can be examined at [this pull request](https://github.com/DECODEproject/bcnnow/pull/33/files)
