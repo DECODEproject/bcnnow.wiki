@@ -5,7 +5,7 @@ These are available at https://github.com/DECODEproject/bcnnow/tree/master/apps/
 It is the system in charge of city equipment. This system fulfills two functions. One is to keep an up to date record of all city buildings and their usage, while the second is to keep a day to day agenda of all public activities held on public buildings. _FILE. XML._
 
 ## BicingCollector
-It is the Bicing stations (bike transport) system of the city of Barcelona. This data source includes elements relating to address (street and number), nearest stations, station status, number of parking spaces and also the number of bikes, mechanics and electrics, available._API. JSON._
+It is the Bicing stations (bike transport) system of the city of Barcelona. This data source includes elements relating to address (street and number), nearest stations, station status, number of parking spaces and also the number of bikes, mechanics and electrics, available. _API. JSON._
 
 ## CityOsCollector
 Internal data lake of the city council, currently under final stages of development, scheduled to start working by January 2018. Currently, initial use cases are being considered for the platform, but eventually the data from ODI, Sentilo, IRIS, ASIA and many other city council sources will be connected to the infrastructure. _ACCESS NOT AVAILABLE (via OAuth 2.0). Web Feature Service (WFS)._
@@ -16,6 +16,8 @@ Proposals and meetings from [PAM process at Decidim Barcelona](https://www.decid
 ## DecodeCollector
 
 ## EquipmentCollector
+This data source includes information on different typologies of equipments and related events, namely: sports, restaurants, health, cemeteries, comerce, culture, religion, associations, public administration, information centers, animals and plants, social services and communication. _API. RDF._
+
 
 ## InsideAirbnbCollector
 It is an independent, non-commercial set of tools and data that allows users to explore how Airbnb is being used in cities. It is a mission-driven activist project which provides data and tools for an informed debate on the impact of Airbnb on residential communities, also for Barcelona. _FILE. CSV._
