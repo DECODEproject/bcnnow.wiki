@@ -50,6 +50,7 @@ It is a platform to generate participatory processes of people in the cities. Co
 
 ## TouristicHouse
 
+It is the “Tourist housing” of the city. Historical resources which contain data available until the last week of the term are published. The resources are ordered by year and term, information that can be found in the name of the resource._ API. CSV. _
 
 # Getting started with adding new collector
 
