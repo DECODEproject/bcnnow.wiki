@@ -25,6 +25,7 @@ It is the “citizen relation system” of the city. An infrastructure that hand
 ## OHBCollector(Indicators OHB1, 2 and 3)
 The Barcelona City Council, the Metropolitan Area of Barcelona (AMB), the Barcelona Provincial Council and the Generalitat/Catalan Government created, in July 2017, a supra-municipal instrument for the analysis and consultation of data related to housing. The institution, named the Barcelona Housing Observatory (O-HB) (Observatori Metropolità de l'Habitatge de Barcelona (O-HB)), is presented as the reference body for citizens and administrations in housing matters, a service to review and analyze the available data on this matter. 
 The O-HB provides citizens with a home data viewer (available at http://www.ohb.cat/ ) with associated cartography and an interactive report where all the indicators can be consulted. The O-HB interactive platform includes 63 indicators, grouped together using the following themes:
+
 * Housing stock.
 * Construction and renovation.
 * Socio-demographic and socio-economic factors.
@@ -35,9 +36,9 @@ The O-HB provides citizens with a home data viewer (available at http://www.ohb.
 
 However, we deem it appropriate to integrate and explore three of these indicators with other external and public sources available in BarcelonaNow, namely the INSIDE AIRBNB data.
 
-●	OHB1 - Housing for tourist use (apartments, housing used for tourism (HUTs) and rural tourism) for every 1,000 inhabitants.
-●	OHB2 - Average contract rental income per m2 (€ m2 / month).
-●	OHB3 - Offer of rooms in hotels and pensions for 1,000 inhabitants.
+* OHB1 - Housing for tourist use (apartments, housing used for tourism (HUTs) and rural tourism) for every 1,000 inhabitants.
+* OHB2 - Average contract rental income per m2 (€ m2 / month).
+* OHB3 - Offer of rooms in hotels and pensions for 1,000 inhabitants.
 
 ## PointsInterestCollector
 
