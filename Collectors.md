@@ -35,6 +35,7 @@ In BarcelonaNOW, 3 indicators are available and can be related to other external
 * OHB3 - Offer of rooms in hotels and pensions for 1,000 inhabitants.
 
 ## PointsInterestCollector
+This source provides information related to the most singular tourist points of interest in the city of Barcelona. _API. XML._
 
 ## SentiloCollector: 
 IoT sensor platform of the city. Currently a closed platform, accessible only to partners, which also has a public area. The platform allows to connect and consume sensors in a federated way. It contains mainly sensors from city council services and pilot projects that have been connected as proof. _API. JSON._
