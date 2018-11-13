@@ -5,6 +5,7 @@ These are available at https://github.com/DECODEproject/bcnnow/tree/master/apps/
 It is the system in charge of city equipment. This system fulfills two functions. One is to keep an up to date record of all city buildings and their usage, while the second is to keep a day to day agenda of all public activities held on public buildings. _FILE. XML._
 
 ## BicingCollector
+It is the Bicing stations (bike transport) system of the city of Barcelona. Includes address (street and number), a list of the nearest stations, station status, number of parking spaces and the number of bikes, mechanics and electrics, available._API. JSON._
 
 ## CityOsCollector
 Internal data lake of the city council, currently under final stages of development, scheduled to start working by January 2018. Currently, initial use cases are being considered for the platform, but eventually the data from ODI, Sentilo, IRIS, ASIA and many other city council sources will be connected to the infrastructure. _ACCESS NOT AVAILABLE (via OAuth 2.0). Web Feature Service (WFS)._
